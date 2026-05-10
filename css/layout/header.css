@@ -1,0 +1,379 @@
+header {
+  position: fixed;
+  top: 53px;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+    transition: transform 0.7s ease;
+}
+header.hidden {
+  transform: translateY(-150%);
+  pointer-events: none;
+}
+.top-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    box-sizing: border-box;
+    padding: 0 20px;
+    height: 54px;
+    background-color: #262626;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    width: 100%;
+    top: 0;
+}
+.top-header img {
+     width: 120px;
+    background: #262626;
+    border-radius: 10%;
+    
+}
+.top-header p {
+    margin: 0;
+    color: #fff;
+}
+.top-header p span {
+   font-weight: bold;
+}
+.top-header button{
+    border: none;
+    box-shadow: 0 2px 0 #6f9a37;
+    background-color: #82b440;
+    font-size: 14px;
+    padding: 5px 20px;
+    line-height: 1.5;
+    color: #262626;
+    border-radius: 4px;
+    font-weight: 500;
+    margin-top: -2px;
+}
+
+
+/**/
+.socil-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 35px;
+    /* position: relative;
+    top: 54px; */
+    background-color: #243344;
+    color: white;
+}
+.phon-number p{
+    color: gray;
+}
+.phon-number span{
+    color: #fff;
+    margin-left:10px;
+    cursor: pointer;
+    transition: var(--main-transition);
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.phon-number i{
+    color: var(--main-color);
+    margin-left: 10px;
+}
+.phon-number span:hover{
+    color: var( --main-color);
+}
+ul.social-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.social-links a{
+       display: block;
+    padding: 16px;
+}
+.social-links  i{
+    color: #fff !important;
+}
+.social-links .fs:hover{
+ background-color: #3b5998 !important;
+
+}
+.social-links a:hover i{
+    animation: rotat 0.3s ease forwards;
+}
+
+.social-links .tw:hover{
+        background-color: #1DA1F2 !important;
+}
+.social-links .is:hover{
+        background: radial-gradient(circle farthest-corner at 35% 100%, #fec564, transparent 50%), radial-gradient(circle farthest-corner at 10% 140%, #feda7e, transparent 50%), radial-gradient(ellipse farthest-corner at 0 -25%, #5258cf, transparent 50%), radial-gradient(ellipse farthest-corner at 20% -50%, #5258cf, transparent 50%), radial-gradient(ellipse farthest-corner at 100% 0, #893dc2, transparent 50%), radial-gradient(ellipse farthest-corner at 60% -20%, #893dc2, transparent 50%), radial-gradient(ellipse farthest-corner at 100% 100%, #d9317a, transparent), linear-gradient(#6559ca, #bc318f 30%, #e42e66 50%, #fa5332 70%, #ffdc80 100%) !important
+    
+}
+.social-links .gt:hover{
+   background-color: #007bb6 !important;
+    
+}
+   
+
+.navbar .container{ 
+        display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: transparent;
+    position: relative;
+    z-index: 11111;
+}
+.navbar{
+    background-color: rgb(255 226 111 / 36%);
+    transition: var(--main-transition);
+}
+.navbar.hidden {
+  transform: translateY(-240%);
+  pointer-events: none;
+}
+.navbar img{
+    width: 240px;
+}
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+   
+} 
+.nav-links a.active{
+    color: var(--main-color);
+    font-weight: 500;
+}
+.nav-links a.active::after{
+    transform: scaleX(1);
+    transform-origin: left;
+}
+.nav-links a{
+    color: var(--secondary-color);
+    font-weight: 500;
+    transition: var(--main-transition);
+}
+
+a.quote-btn {
+    background: #fff;
+    padding: 15px 15px;
+    color: var(--secondary-color);
+    transition: var(--main-transition);
+}
+a.quote-btn:hover {
+    background: var(--secondary-color);
+    color: var(--main-color);
+}
+.nav-links a {
+    display: block;
+   padding: 5px 0;
+}
+.navbar i{
+    color: var(--secondary-color);
+    font-size: 22px;
+    cursor: pointer;
+}
+.navbar {
+    height: 100px;
+ 
+}
+.nav-links a {
+    position: relative;
+}
+.nav-links a::after {
+       content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 100%;
+    height: 2px;
+    background: var(--main-color);
+
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.3s ease;
+}
+
+
+
+.nav-links a:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+
+
+header.scrolled .navbar {
+    background: #fff;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+
+
+/* burgur menu */
+.menu-toggle {
+  width: 30px;
+  height: 22px;
+
+  display: none;
+
+  flex-direction: column;
+  justify-content: space-between;
+
+  cursor: pointer;
+
+  z-index: 20000;
+}
+.menu-toggle span {
+  width: 100%;
+  height: 3px;
+  background: var(--secondary-color);
+
+  transition: 0.4s ease;
+}
+.menu-toggle.active{
+       z-index: 111111111;
+}
+ 
+      .menu-toggle.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+    .menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+    .menu-toggle.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(5px, -5px);
+    }
+ 
+
+@media (max-width: 991px) {
+
+    .socil-header{
+       display: none;
+    }
+    .navbar{
+        background-color: #fff;
+        box-shadow: 0 0 10px #ddd;
+           position: fixed;
+           width: 100%;
+    z-index: 11111;
+    }
+    .navbar i{
+        opacity: 1;
+        visibility: visible;
+    }
+
+  .menu-toggle {
+    display: flex;
+     position: absolute;
+    top: 145px;
+    right: 20px;
+  }
+ .menu-toggle span {
+    background-color: var(--main-color);
+  }
+}
+
+
+
+@media (max-width: 991px) {
+
+
+   .nav-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 300px;
+    height: 100vh;
+    background: #243344;
+    padding-top: 120px;
+    transition: 0.5s ease;
+    z-index: 1500; /* فوق الـ navbar */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* يدفع السوشيال للأسفل */
+    padding-bottom: 40px;
+  }
+  .nav-links{
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+  .nav-links a {
+    color: #fff;
+  }
+  .menu-toggle{
+      right: 20px;
+        top: 40px;
+         z-index: 20000;
+    }
+    /* البرغر يكون فوق المنيو */
+  .menu-toggle span{
+    background-color: var(--main-color);
+  }
+
+ /* السوشيال لنكس داخل المنيو */
+  .mobile-social {
+    display: flex !important;
+    justify-content: center;
+    gap: 5px;
+    padding: 0 10px;
+
+  }
+
+  .mobile-social a {
+    padding: 12px;
+  }
+
+  
+ 
+
+  
+.nav-menu.active-menu{
+    right: 0;
+}
+}
+
+@media (min-width: 991px) {
+     .mobile-social{
+        display: none !important;
+     }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* anmation for socile link in header */
+@keyframes rotat {
+    0% {
+        transform: rotate(0);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+
+
+
+
+
+
+

@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shoping</title>
+    <!-- Basic stylesheet -->
+   <!-- Default Theme -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/owl.carousel.min.css">
+  <link rel="stylesheet" href="css/owl.theme.default.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <!-- link data taple laiprary -->
+  <link rel="stylesheet" href="css/datatables.min.css">
+  <!-- counter laiprary -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flipclock/0.7.8/flipclock.css">
+  <!-- counter laiprary -->
+ <!-- icon laypraru -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+ <!-- icon laypraru -->
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="css/all.min.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&#038;display=swap" rel="stylesheet" />
+   <!-- <link rel="stylesheet" href="css/normalize.css" /> -->
+<link rel="stylesheet" href="css/global/reset.css" />
+<link rel="stylesheet" href="css/global/variables.css" />
+<link rel="stylesheet" href="css/global/framworke.css" />
+<link rel="stylesheet" href="css/global/global.css" />
+<!-- layout -->
+<link rel="stylesheet" href="css/layout/header.css" />
+<link rel="stylesheet" href="css/layout/footer.css" />
+<!-- pages -->
+<link rel="stylesheet" href="css/pages/home.css" />
+<link rel="stylesheet" href="css/pages/about.css" />
+<link rel="stylesheet" href="css/pages/services.css" />
+<link rel="stylesheet" href="css/pages/shop.css" />
+  </head>
+<body>
+
+
+    <div class="top-header">
+    <a href="" class="top-logo"><img src="imgeas/logo-2n.png" alt="logo"></a>
+    <p>Limited time offer, Buy XTRA WordPress theme only <span> $39</span></p>
+    <button class="">Download XTRA Theme</button>
+  </div>
+    
+
+<header id="header">
+    <div class="socil-header">
+    <div class="phon-number">
+      <p>Have any questions? call us <i class="fa-solid fa-phone"></i><span>+(970)-5976-55228</span></p>
+    </div>
+     <ul class="social-links">
+         <li class="fs"><a href="https://www.facebook.com/oday.saad.31" target="_blank"> <i class="fa-brands fa-facebook-f"></i></a></li>
+         <li class="tw"><a href="https://x.com/odaysaad18" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li>
+         <li class="is"><a href="https://www.instagram.com/oday_saad2003/?hl=ar" target="_blank"><i class="fa-brands fa-instagram"></i> </a></li>
+         <li class="gt"><a href="https://github.com/odaysaad2003-png" target="_blank"><i class="fa-brands fa-github"></i> </a></li>
+        </ul>
+  </div>
+
+  <div class="navbar">
+
+  <div class="container">
+
+    <a href="#" class="logo">
+      <img src="imgeas/logo-construction.png" alt="logo">
+    </a>
+
+    <nav class="nav-menu">
+
+      <ul class="nav-links">
+
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="about.html" >About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="shope.html"  class="active">Shop</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="contact.html">Contact</a></li>
+
+      </ul>
+
+       <!-- أضف هاد الجزء الجديد -->
+  <ul class="social-links mobile-social">
+    <li class="fs"><a href="https://www.facebook.com/oday.saad.31" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
+    <li class="tw"><a href="https://x.com/odaysaad18" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li>
+    <li class="is"><a href="https://www.instagram.com/oday_saad2003/?hl=ar" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+    <li class="gt"><a href="https://github.com/odaysaad2003-png" target="_blank"><i class="fa-brands fa-github"></i></a></li>
+  </ul>
+
+    </nav>
+    <!-- <i class="fa-solid fa-magnifying-glass"></i> -->
+
+    <a href="#" class="quote-btn">
+      Get A Quote
+    </a>
+
+  </div>
+  <div class="menu-toggle">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>  
+
+</div>
+</header>
+
+<!-- HTML فقط للـProgress Bar -->
+<div class="progress-container" id="progress-container">
+    <div class="progress-bar" id="progress-bar"></div>
+    <div class="scroll-icon">↑</div>
+</div>
+
+
+
+
+<!-- section shoping -->
+
+<!-- SHOP MAIN -->
+<div class="shop-layout">
+
+  <!-- TOOLBAR -->
+  <div class="shop-toolbar">
+    <p class="results-count">عرض <strong id="visible-count">7</strong> من أصل <strong>7</strong> منتج</p>
+    <div class="toolbar-right">
+      <select class="sort-select" id="sort-select">
+        <option value="default">الترتيب الافتراضي</option>
+        <option value="price-asc">السعر: الأقل أولاً</option>
+        <option value="price-desc">السعر: الأعلى أولاً</option>
+        <option value="name">الاسم</option>
+      </select>
+      <div class="view-btns">
+        <button class="active" id="btn-grid" title="عرض شبكي">⊞</button>
+        <button id="btn-list" title="عرض قائمة">☰</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FILTER TABS -->
+  <div class="filter-bar" role="tablist">
+    <button class="filter-tab active" data-filter="all" role="tab">
+      <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+      جميع المنتجات <span class="tab-count">8</span>
+    </button>
+    <button class="filter-tab" data-filter="new-arrival" role="tab">
+      <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+      وصل حديثاً <span class="tab-count">7</span>
+    </button>
+    <button class="filter-tab" data-filter="best-seller" role="tab">
+      <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      الأكثر مبيعاً <span class="tab-count">4</span>
+    </button>
+    <button class="filter-tab" data-filter="featured" role="tab">
+      <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      مميز <span class="tab-count">3</span>
+    </button>
+    <button class="filter-tab" data-filter="exclusive" role="tab">
+      <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+      حصري <span class="tab-count">3</span>
+    </button>
+    <button class="filter-tab" data-filter="limited" role="tab">
+      <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      إصدار محدود <span class="tab-count">3</span>
+    </button>
+  </div>
+
+  <!-- PRODUCTS GRID -->
+  <div class="products-grid" id="products-grid">
+
+    <div class="product-card"
+      data-category="best-seller new-arrival"
+      data-price="35"
+      data-name="خوذة الأمان الاحترافية">
+      <span class="card-badge">$35</span>
+      <span class="card-category-tag">أمان</span>
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=400&q=80" alt="خوذة أمان صفراء" loading="lazy">
+        <div class="card-actions">
+          <button class="action-btn" title="إضافة للمفضلة" onclick="toggleWish(this)">♡</button>
+          <button class="action-btn" title="مقارنة">⇄</button>
+          <button class="action-btn" title="عرض سريع">⌕</button>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="card-cat">معدات أمان</p>
+        <h3 class="card-name">خوذة الأمان الاحترافية</h3>
+        <div class="card-stars">★★★★★ <span>(128)</span></div>
+        <div class="card-footer">
+          <div>
+            <span class="card-price-old">$48</span>
+            <span class="card-price">$35</span>
+          </div>
+          <button class="add-to-cart" onclick="addToCart(this, 'خوذة الأمان')">+ سلة</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card"
+      data-category="exclusive new-arrival"
+      data-price="20"
+      data-name="حقيبة الأدوات المتكاملة">
+      <span class="card-badge">$20</span>
+      <span class="card-category-tag">أدوات</span>
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=400&q=80" alt="حقيبة أدوات" loading="lazy">
+        <div class="card-actions">
+          <button class="action-btn" title="إضافة للمفضلة" onclick="toggleWish(this)">♡</button>
+          <button class="action-btn" title="مقارنة">⇄</button>
+          <button class="action-btn" title="عرض سريع">⌕</button>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="card-cat">حصري</p>
+        <h3 class="card-name">حقيبة الأدوات المتكاملة</h3>
+        <div class="card-stars">★★★★☆ <span>(87)</span></div>
+        <div class="card-footer">
+          <span class="card-price">$20</span>
+          <button class="add-to-cart" onclick="addToCart(this, 'حقيبة الأدوات')">+ سلة</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card"
+      data-category="exclusive new-arrival"
+      data-price="18"
+      data-name="جهاز قياس متعدد الوظائف">
+      <span class="card-badge">$18</span>
+      <span class="card-category-tag">قياس</span>
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80" alt="جهاز قياس" loading="lazy">
+        <div class="card-actions">
+          <button class="action-btn" title="إضافة للمفضلة" onclick="toggleWish(this)">♡</button>
+          <button class="action-btn" title="مقارنة">⇄</button>
+          <button class="action-btn" title="عرض سريع">⌕</button>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="card-cat">حصري</p>
+        <h3 class="card-name">جهاز قياس متعدد الوظائف</h3>
+        <div class="card-stars">★★★★★ <span>(204)</span></div>
+        <div class="card-footer">
+          <span class="card-price">$18</span>
+          <button class="add-to-cart" onclick="addToCart(this, 'جهاز القياس')">+ سلة</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card"
+      data-category="featured best-seller new-arrival"
+      data-price="65"
+      data-name="مثقاب كهربائي احترافي">
+      <span class="card-badge sale">SALE</span>
+      <span class="card-category-tag">كهربائي</span>
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?w=400&q=80" alt="مثقاب كهربائي" loading="lazy">
+        <div class="card-actions">
+          <button class="action-btn" title="إضافة للمفضلة" onclick="toggleWish(this)">♡</button>
+          <button class="action-btn" title="مقارنة">⇄</button>
+          <button class="action-btn" title="عرض سريع">⌕</button>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="card-cat">مميز · الأكثر مبيعاً</p>
+        <h3 class="card-name">مثقاب كهربائي احترافي</h3>
+        <div class="card-stars">★★★★★ <span>(342)</span></div>
+        <div class="card-footer">
+          <div>
+            <span class="card-price-old">$89</span>
+            <span class="card-price">$65</span>
+          </div>
+          <button class="add-to-cart" onclick="addToCart(this, 'المثقاب الكهربائي')">+ سلة</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card"
+      data-category="limited new-arrival"
+      data-price="45"
+      data-name="مستوى ليزر ذكي">
+      <span class="card-badge">$45</span>
+      <span class="card-category-tag">ليزر</span>
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1617191400380-1b82b5eded08?w=400&q=80" alt="مستوى ليزر" loading="lazy">
+        <div class="card-actions">
+          <button class="action-btn" title="إضافة للمفضلة" onclick="toggleWish(this)">♡</button>
+          <button class="action-btn" title="مقارنة">⇄</button>
+          <button class="action-btn" title="عرض سريع">⌕</button>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="card-cat">إصدار محدود</p>
+        <h3 class="card-name">مستوى ليزر ذكي</h3>
+        <div class="card-stars">★★★★☆ <span>(56)</span></div>
+        <div class="card-footer">
+          <span class="card-price">$45</span>
+          <button class="add-to-cart" onclick="addToCart(this, 'مستوى الليزر')">+ سلة</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card"
+      data-category="featured best-seller new-arrival"
+      data-price="28"
+      data-name="طقم مفاتيح ألن احترافية">
+      <span class="card-badge">$28</span>
+      <span class="card-category-tag">أدوات يدوية</span>
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=400&q=80" alt="مفاتيح ألن" loading="lazy">
+        <div class="card-actions">
+          <button class="action-btn" title="إضافة للمفضلة" onclick="toggleWish(this)">♡</button>
+          <button class="action-btn" title="مقارنة">⇄</button>
+          <button class="action-btn" title="عرض سريع">⌕</button>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="card-cat">مميز · الأكثر مبيعاً</p>
+        <h3 class="card-name">طقم مفاتيح ألن احترافية</h3>
+        <div class="card-stars">★★★★★ <span>(189)</span></div>
+        <div class="card-footer">
+          <span class="card-price">$28</span>
+          <button class="add-to-cart" onclick="addToCart(this, 'طقم مفاتيح ألن')">+ سلة</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card"
+      data-category="limited featured"
+      data-price="120"
+      data-name="مفك براغي لاسلكي بطارية">
+      <span class="card-badge">$120</span>
+      <span class="card-category-tag">لاسلكي</span>
+      <div class="card-img-wrap">
+        <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=400&q=80" alt="مفك براغي" loading="lazy">
+        <div class="card-actions">
+          <button class="action-btn" title="إضافة للمفضلة" onclick="toggleWish(this)">♡</button>
+          <button class="action-btn" title="مقارنة">⇄</button>
+          <button class="action-btn" title="عرض سريع">⌕</button>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="card-cat">إصدار محدود</p>
+        <h3 class="card-name">مفك براغي لاسلكي بطارية</h3>
+        <div class="card-stars">★★★★★ <span>(97)</span></div>
+        <div class="card-footer">
+          <div>
+            <span class="card-price-old">$155</span>
+            <span class="card-price">$120</span>
+          </div>
+          <button class="add-to-cart" onclick="addToCart(this, 'المفك اللاسلكي')">+ سلة</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Empty state -->
+    <div class="empty-state" id="empty-state">
+      <div class="empty-icon">📦</div>
+      <p>لا توجد منتجات في هذه الفئة حالياً</p>
+    </div>
+  </div>
+
+  <!-- PAGINATION -->
+  <div class="pagination">
+   <a href="shope.html"> <button class="page-btn">&#8249;</button></a>
+    <a href="shope.html"><button class="page-btn active">1</button></a>
+    <a href="shopeTo.html"><button class="page-btn">2</button></a>
+    <a href="shopeTO.html"> <button class="page-btn">&#8250;</button></a>
+  </div>
+</div>
+
+<!-- ========================================
+     SECTION 1: FEATURED BRANDS
+     ======================================== -->
+<section class="brands-section">
+
+  <div class="section-head">
+    <span class="section-tag">TOP BRANDS</span>
+
+    <h2 class="section-title">
+      Trusted <span>Global Brands</span>
+    </h2>
+
+    <p class="section-sub">
+      We partner with the world’s leading construction and power tool manufacturers
+    </p>
+  </div>
+
+  <div class="brands-grid">
+
+    <div class="brand-card">
+      <div class="brand-glow"></div>
+
+      <div class="brand-top">
+        <div class="brand-logo">DWT</div>
+        <span class="brand-badge">PREMIUM</span>
+      </div>
+
+      <h3 class="brand-name">DeWalt</h3>
+
+      <div class="brand-info">
+        <span>42 Products</span>
+        <span>★ 4.9</span>
+      </div>
+    </div>
+
+    <div class="brand-card">
+      <div class="brand-glow"></div>
+
+      <div class="brand-top">
+        <div class="brand-logo">MKT</div>
+        <span class="brand-badge">HOT</span>
+      </div>
+
+      <h3 class="brand-name">Makita</h3>
+
+      <div class="brand-info">
+        <span>38 Products</span>
+        <span>★ 4.8</span>
+      </div>
+    </div>
+
+    <div class="brand-card">
+      <div class="brand-glow"></div>
+
+      <div class="brand-top">
+        <div class="brand-logo">BSH</div>
+        <span class="brand-badge">TOP</span>
+      </div>
+
+      <h3 class="brand-name">Bosch</h3>
+
+      <div class="brand-info">
+        <span>55 Products</span>
+        <span>★ 5.0</span>
+      </div>
+    </div>
+
+    <div class="brand-card">
+      <div class="brand-glow"></div>
+
+      <div class="brand-top">
+        <div class="brand-logo">MLW</div>
+        <span class="brand-badge">NEW</span>
+      </div>
+
+      <h3 class="brand-name">Milwaukee</h3>
+
+      <div class="brand-info">
+        <span>29 Products</span>
+        <span>★ 4.7</span>
+      </div>
+    </div>
+
+    <div class="brand-card">
+      <div class="brand-glow"></div>
+
+      <div class="brand-top">
+        <div class="brand-logo">HLT</div>
+        <span class="brand-badge">PRO</span>
+      </div>
+
+      <h3 class="brand-name">Hilti</h3>
+
+      <div class="brand-info">
+        <span>17 Products</span>
+        <span>★ 4.9</span>
+      </div>
+    </div>
+
+    <div class="brand-card">
+      <div class="brand-glow"></div>
+
+      <div class="brand-top">
+        <div class="brand-logo">STL</div>
+        <span class="brand-badge">BEST</span>
+      </div>
+
+      <h3 class="brand-name">Stanley</h3>
+
+      <div class="brand-info">
+        <span>33 Products</span>
+        <span>★ 4.8</span>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ========================================
+     SECTION 2: WHY BUY FROM US
+     ======================================== -->
+<section class="features-section">
+
+  <div class="features-overlay"></div>
+
+  <div class="features-inner">
+
+    <div class="section-head">
+      <span class="section-tag">WHY CHOOSE US</span>
+
+      <h2 class="section-title">
+        Built For <span>Professionals</span>
+      </h2>
+
+      <p class="section-sub">
+        Premium tools, fast delivery, trusted support, and unmatched quality for every project
+      </p>
+    </div>
+
+    <div class="features-grid">
+
+      <!-- ITEM -->
+      <div class="feature-card">
+
+        <div class="feature-glow"></div>
+
+        <div class="feature-icon-wrap">
+          <div class="feature-icon">🚚</div>
+        </div>
+
+        <div class="feature-content">
+          <h3 class="feature-title">Fast Free Shipping</h3>
+
+          <p class="feature-desc">
+            Free delivery on orders over $50 with ultra-fast shipping across all cities
+          </p>
+        </div>
+
+        <div class="feature-number">01</div>
+
+      </div>
+
+      <!-- ITEM -->
+      <div class="feature-card">
+
+        <div class="feature-glow"></div>
+
+        <div class="feature-icon-wrap">
+          <div class="feature-icon">🛡️</div>
+        </div>
+
+        <div class="feature-content">
+          <h3 class="feature-title">2 Years Warranty</h3>
+
+          <p class="feature-desc">
+            Every product is backed with a full warranty against manufacturing defects
+          </p>
+        </div>
+
+        <div class="feature-number">02</div>
+
+      </div>
+
+      <!-- ITEM -->
+      <div class="feature-card">
+
+        <div class="feature-glow"></div>
+
+        <div class="feature-icon-wrap">
+          <div class="feature-icon">🔄</div>
+        </div>
+
+        <div class="feature-content">
+          <h3 class="feature-title">Easy Returns</h3>
+
+          <p class="feature-desc">
+            Simple and flexible return policy with no complicated procedures
+          </p>
+        </div>
+
+        <div class="feature-number">03</div>
+
+      </div>
+
+      <!-- ITEM -->
+      <div class="feature-card">
+
+        <div class="feature-glow"></div>
+
+        <div class="feature-icon-wrap">
+          <div class="feature-icon">🏆</div>
+        </div>
+
+        <div class="feature-content">
+          <h3 class="feature-title">100% Genuine Products</h3>
+
+          <p class="feature-desc">
+            We work directly with official manufacturers to guarantee original quality
+          </p>
+        </div>
+
+        <div class="feature-number">04</div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TOAST -->
+<div class="toast" id="toast">
+  <span id="toast-msg">✓ تمت الإضافة للسلة</span>
+</div>
+
+
+
+
+
+
+
+
+<!-- section shoping -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- start footer section -->
+
+
+<footer class="footer">
+
+  <!-- glowing shapes -->
+  <div class="footer-shape shape-1"></div>
+  <div class="footer-shape shape-2"></div>
+
+  <div class="container">
+
+    <!-- FOOTER TOP -->
+
+    <div class="footer-top">
+
+      <!-- LOGO + ABOUT -->
+
+      <div class="footer-box">
+
+        <a href="#" class="footer-logo">
+
+          <img src="imgeas/logo-construction.png" alt="logo">
+
+        </a>
+
+        <p>
+          We provide high-quality construction services with modern engineering solutions and professional project management for companies and businesses.
+        </p>
+
+        <!-- SOCIAL -->
+
+        <div class="footer-social">
+
+          <li class="fs"><a href="https://www.facebook.com/oday.saad.31" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
+        <li class="tw"><a href="https://x.com/odaysaad18" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li>
+       <li class="is"><a href="https://www.instagram.com/oday_saad2003/?hl=ar" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+       <li class="gt"><a href="https://github.com/odaysaad2003-png" target="_blank"><i class="fa-brands fa-github"></i></a></li>
+
+        </div>
+
+      </div>
+
+      <!-- QUICK LINKS -->
+
+      <div class="footer-box">
+
+        <h3>Quick Links</h3>
+
+        <ul>
+
+              <li><a href="index.html"  >Home</a></li>
+        <li><a href="about.html" >About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="shope.html" class="active" >Shop</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="contact.html" >Contact</a></li>
+
+        </ul>
+
+      </div>
+
+      <!-- SERVICES -->
+
+      <div class="footer-box">
+
+        <h3>Services</h3>
+
+        <ul>
+
+          <li><a href="#">Construction</a></li>
+
+          <li><a href="#">Architecture</a></li>
+
+          <li><a href="#">Road Construction</a></li>
+
+          <li><a href="#">Engineering</a></li>
+
+          <li><a href="#">Project Planning</a></li>
+
+        </ul>
+
+      </div>
+
+      <!-- CONTACT -->
+
+      <div class="footer-box">
+
+        <h3>Contact Info</h3>
+
+        <ul class="footer-contact">
+
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            Palestine - Gaza - Alrimal
+          </li>
+
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            +970 5976 55228
+          </li>
+
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            odaysaad2003@gmail.com
+          </li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+    <!-- FOOTER BOTTOM -->
+
+    <div class="footer-bottom">
+
+      <p>
+        © 2026 Construction Company. All Rights Reserved.
+      </p>
+
+    </div>
+
+  </div>
+
+</footer>
+
+<!-- end footer section -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- jQuery --> 
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<!-- AOS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<!-- Bootstrap -->
+<script src="js/bootstrap.bundle.min.js"></script>
+  <!-- <script src="js/jquery-migrate-3.6.0.js"></script> -->
+   <!-- owl-carousel -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="js/owl.carousel.min.js"></script>
+<script src="js/datatables.min.js"></script>
+<script src="js/global/main.js"></script>
+<script src="js/pages/home.js"></script>
+<script src="js/pages/about.js"></script>
+<script src="js/layout/header.js"></script>
+<script src="js/layout/footer.js"></script>
+<script src="js/pages/services.js"></script>
+<script src="js/pages/shop.js"></script>
+
+</body>
+</html>

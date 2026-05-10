@@ -1,0 +1,86 @@
+:root {
+  --main-color: #f4c03b;
+  --secondary-color: #001659;
+  --section-padding: 100px;
+  --main-transition: 0.45s;
+}
+
+:root {
+  --gold:      #D4891A;
+  --gold-d:    #B8720E;
+  --gold-l:    #F5A623;
+
+  --dark:      #FAFAF8;
+  --dark2:     #FFFFFF;
+  --dark3:     #F4F2EE;
+  --dark4:     #EAE8E3;
+  --mid:       #D6D3CC;
+  --border:    #E2DED7;
+  --text:      #1A1814;
+  --muted:     #7A756C;
+  --white:     #1A1814;
+
+  --radius:    6px;
+  --radius-lg: 12px;
+  --shadow:    0 8px 32px rgba(0,0,0,.10);
+  --trans:     .28s cubic-bezier(.4,0,.2,1);
+}
+/* CSS فقط للـProgress Bar */
+.progress-container {
+position: fixed;
+    top: 400px;
+    left: -50px;
+    width: 200px;
+    height: 6px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    z-index: 994499;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transform: rotate(90deg);
+}
+
+#progress-bar {
+ width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #917f51, #e3bc58, var(--main-color));
+    border-radius: 10px;
+    transition: width 0.5s linear;
+    position: relative;
+
+}
+
+.scroll-icon {
+position: absolute;
+    top: -6px;
+    right:-12px;
+    width: 20px;
+    height: 20px;
+    background: var(--main-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    color: #ffffff;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    transform: rotate(-90deg);
+    
+}
+
+.progress-container:hover .scroll-icon {
+    opacity: 1;
+}
+
+.progress-container:hover {
+    transform: scale(1.05) rotate(90deg);
+    box-shadow: 0 6px 20px rgba(239, 217, 16, 0.3);
+}
+
+
+
+
+/* scroll */
